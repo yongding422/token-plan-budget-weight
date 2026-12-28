@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Shell(uv --version; python --version; git --version; pwsh --version 2>&1; specify version 2>&1)",
+      "Shell(uv:*)",
+      "Shell(python --version)",
+      "Shell(git:*)",
+      "Shell(pwsh --version)",
+      "Shell(specify:*)",
+      "Shell(rustc:*)",
+      "Shell(cargo:*)",
+      "Shell(rustup:*)",
+      "Shell(where:*)",
+      "Shell(pwsh -File \".specify/scripts/powershell/resolve-template.ps1\" constitution-template -Json)",
+      "Shell(pwsh -File \".specify/scripts/powershell/resolve-template.ps1\" spec-template -Json)",
+      "Shell(mkdir \"specs\\001-token-usage-widget\\checklists\" 2>&1; echo done)",
+      "Shell(mkdir:*)",
+      "Shell(dir:*)",
+      "powershell"
+    ],
+    "deny": [],
+    "defaultMode": "default"
+  }
+}
